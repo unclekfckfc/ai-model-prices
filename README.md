@@ -49,6 +49,13 @@ print(df.nsmallest(10, "input_usd_per_mtok")[["id", "input_usd_per_mtok", "outpu
 - 需要历史变动、变动告警、全量商用授权与 SLA：https://unclekfckfc.github.io/price/site/order.html
 - 同源网站（按真实用量算月成本）：https://unclekfckfc.github.io/price/site/
 
+## 支持这个项目 · Support
+
+这份表如果帮你省了时间，可以订阅：每周变更摘要（谁涨价、谁降价、幅度多少）+ 定制字段导出。
+
+- 爱发电（￥68/月）：https://afdian.com/a/ai-model-prices
+- 项目主页：https://unclekfckfc.github.io/price/site/
+
 ## 本地重建
 
 ```bash
