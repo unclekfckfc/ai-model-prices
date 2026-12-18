@@ -1,13 +1,12 @@
 name: 成本体检申请
- description: 不想公开谈价格就填这里。四项必填，其余可以留空。
-description: 提交月用量结构，先给你一个不需要见面的初判；需要深入再谈交付。
+description: 提交月用量结构，先给不需要见面的初判；需要深入再谈交付。不想公开谈价格就填这里。
 title: "[体检] "
 labels: ["audit-request"]
 body:
   - type: markdown
     attributes:
       value: |
-        填完点 Submit 就行，不需要注册其他表单。数字不确定可以先估，标一下“估”字。
+        填完点 Submit 就行。数字不确定可以先估，标一下“估”字。
         口径：每百万 token 的挂牌价，不含商务折扣、缓存命中价。
 
   - type: input
