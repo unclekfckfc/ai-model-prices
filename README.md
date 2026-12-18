@@ -64,9 +64,9 @@ print("ratio median:", st.median(float(r["output_usd_per_mtok"]) / float(r["inpu
 
 上面的表是「1 亿 token」的标准化结果，不是你的账。填自己的月输入/输出 token 数，直接出三档结构的对比：
 
-**https://unclekfckfc.github.io/price/site/calculator.html**
+**https://unclekfckfc.github.io/price/site/calculator.html?src=readme**
 
-也可以带参数直达：`?u=70000000&o=30000000`（u = 月输入 token，o = 月输出 token）。
+也可以带参数直达：`?u=70000000&o=30000000&src=readme`（u = 月输入 token，o = 月输出 token）。
 
 ## 怎么保证数字可用
 
@@ -84,9 +84,13 @@ print("ratio median:", st.median(float(r["output_usd_per_mtok"]) / float(r["inpu
 
 ## 想让我帮你算一遍
 
-把你近一个月的**输入 token 数**和**输出 token 数**（账单上都有）发我，我按这 473 个模型的挂牌价复算一版，告诉你哪些调用换掉能省多少、换掉之后哪些不能用。交付一份对比表，不订阅、不自动续费。
+不想自己填表，也可以把账单丢过来。三档报价与交付物写在单独的页面上（价格、几天交、不包含什么，全都写明）：
 
-联系方式：仓库 Issues，或网站首页的联系入口。
+**https://unclekfckfc.github.io/audit/**
+
+自己做的活就不收钱：把你近一个月的**输入 token 数**和**输出 token 数**（账单上都有）发我，我按这 473 个模型的挂牌价复算一版，告诉你哪些调用换掉能省多少、换掉之后哪些不能用。交付一份对比表，不订阅、不自动续费。
+
+联系方式：仓库 Issues，或报价页上的下单入口。
 
 ## 本地重建
 
