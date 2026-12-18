@@ -1,0 +1,57 @@
+name: 成本体检申请
+ description: 不想公开谈价格就填这里。四项必填，其余可以留空。
+description: 提交月用量结构，先给你一个不需要见面的初判；需要深入再谈交付。
+title: "[体检] "
+labels: ["audit-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        填完点 Submit 就行，不需要注册其他表单。数字不确定可以先估，标一下“估”字。
+        口径：每百万 token 的挂牌价，不含商务折扣、缓存命中价。
+
+  - type: input
+    id: tokens_in
+    attributes:
+      label: 每月输入 token 量
+      description: 例如 9000万 / 90M。不知道就写最近一个月账单上的数字。
+      placeholder: 9000万
+    validations:
+      required: true
+
+  - type: input
+    id: tokens_out
+    attributes:
+      label: 每月输出 token 量
+      placeholder: 1000万
+    validations:
+      required: true
+
+  - type: input
+    id: models_now
+    attributes:
+      label: 现在用的模型和渠道
+      description: 例如 gpt-6.2-sol 官方直连；或 OpenRouter 混用。
+      placeholder: gpt-6.2-sol / OpenRouter
+    validations:
+      required: true
+
+  - type: dropdown
+    id: latency
+    attributes:
+      label: 能不能接受 24 小时延迟（batch 半价的前提）
+      options:
+        - 可以，离线任务为主
+        - 部分可以
+        - 不行，全部要实时
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 其他背景（选填）
+      description: 业务场景、质量红线、已经踩过的坑。
+      placeholder: 客服问答，不能出现编造信息；已经试过换 flash 档但答非所问。
+    validations:
+      required: false
