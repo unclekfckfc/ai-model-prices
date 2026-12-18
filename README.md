@@ -60,6 +60,14 @@ print("paid:", len(rows))  # 445
 print("ratio median:", st.median(float(r["output_usd_per_mtok"]) / float(r["input_usd_per_mtok"]) for r in rows))
 ```
 
+## 自己算：把月账单拆成三档
+
+上面的表是「1 亿 token」的标准化结果，不是你的账。填自己的月输入/输出 token 数，直接出三档结构的对比：
+
+**https://unclekfckfc.github.io/price/site/calculator.html**
+
+也可以带参数直达：`?u=70000000&o=30000000`（u = 月输入 token，o = 月输出 token）。
+
 ## 怎么保证数字可用
 
 - 源：OpenRouter 公开接口 `https://openrouter.ai/api/v1/models`，每天自动拉取并提交（`.github/workflows/update-dataset.yml`）。
