@@ -38,27 +38,26 @@ print(df.nsmallest(10, "input_usd_per_mtok")[["id", "input_usd_per_mtok", "outpu
 
 **「哪个模型便宜」没有唯一答案，因为输出/输入的定价倍率差了 82 倍。**
 
-447 个有价模型里，`output ÷ input` 的倍率从 **1.00**（Gemma 2 27B、Llama 3.1 70B）一路到 **82.81**（Kimi K3），中位数 **5.00**。
+445 个同时有输入价和输出价的模型里，`output ÷ input` 的倍率从 **1.00**（Gemma 2 27B、Llama 3.1 70B：输入输出同价）一路到 **82.81**（Kimi Latest：输入 $0.192、输出 $15.90），中位数 **5.00**。
 
 所以同一句话「月 1 亿 token 花多少钱」，换个输入输出比例，答案就变：
 
 | 用量结构 | 最便宜的模型 | 月成本 | 中位模型月成本 |
 | --- | --- | --- | --- |
-| 检索问答 9:1 | inclusionAI: Ling 3.0 Flash | $2.52 | $77.00 |
-| 对话 7:3 | Mistral: Mistral Nemo | $2.93 | $105.60 |
-| 长文生成 3:7 | Mistral: Mistral Nemo | $2.97 | $177.57 |
+| 检索问答 9:1 | Ling 3.0 Flash | $2.52 | $76.50 |
+| 对话 7:3 | Mistral Nemo | $2.93 | $105.60 |
+| 长文生成 3:7 | Mistral Nemo | $2.97 | $174.78 |
 
-三行都是**同样的 1 亿 token**，只把输出占比从 10% 提到 70%，中位成本就从 $77 涨到 $177.57（**2.3 倍**），而且「最便宜」的第一名会换人。
+三行都是**同样的 1 亿 token**，只把输出占比从 10% 提到 70%，中位成本就从 $76.50 涨到 $174.78（**2.29 倍**），而且「最便宜」的第一名会换人。
 
-口径：416 个付费且 `context ≥ 100k` 的模型；成本 = 输入量 × 输入价 + 输出量 × 输出价；不含缓存折扣、阶梯价、batch 折扣。复算见下方脚本。
+口径：445 个有价模型中，`context ≥ 100k` 的 416 个；成本 = 输入量 × 输入价 + 输出量 × 输出价；不含缓存折扣、阶梯价、batch 折扣。复算脚本见下方。
 
 ```python
 import csv, statistics as st
 rows = [r for r in csv.DictReader(open("data/models.csv", encoding="utf-8"))
         if float(r["input_usd_per_mtok"] or 0) > 0 and float(r["output_usd_per_mtok"] or 0) > 0]
-print("paid:", len(rows))
-print("input median:", st.median([float(r["input_usd_per_mtok"]) for r in rows]))
-print("output median:", st.median([float(r["output_usd_per_mtok"]) for r in rows]))
+print("paid:", len(rows))  # 445
+print("ratio median:", st.median(float(r["output_usd_per_mtok"]) / float(r["input_usd_per_mtok"]) for r in rows))
 ```
 
 ## 怎么保证数字可用
@@ -79,7 +78,7 @@ print("output median:", st.median([float(r["output_usd_per_mtok"]) for r in rows
 
 把你近一个月的**输入 token 数**和**输出 token 数**（账单上都有）发我，我按这 473 个模型的挂牌价复算一版，告诉你哪些调用换掉能省多少、换掉之后哪些不能用。交付一份对比表，不订阅、不自动续费。
 
-联系方式见仓库 Issues，或网站首页的联系入口。
+联系方式：仓库 Issues，或网站首页的联系入口。
 
 ## 本地重建
 
