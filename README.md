@@ -68,6 +68,8 @@ print("ratio median:", st.median(float(r["output_usd_per_mtok"]) / float(r["inpu
 
 也可以带参数直达：`?u=70000000&o=30000000&src=readme`（u = 月输入 token，o = 月输出 token）。
 
+想看「我现在这个模型一个月到底花多少」：选模型 + 填月用量，直接出含重试的真实月成本、年化，以及同模态更便宜的替代（带分层路由估算）—— **https://unclekfckfc.github.io/bill/?src=readme**
+
 ## 怎么保证数字可用
 
 - 源：OpenRouter 公开接口 `https://openrouter.ai/api/v1/models`，每天自动拉取并提交（`.github/workflows/update-dataset.yml`）。
