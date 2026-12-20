@@ -32,8 +32,8 @@ qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,0.03,0.13,1000000,text+image+video->
 qwen/qwen4-35b-a3b:batch,Qwen: Qwen4 35B A3B (batch),qwen,0.03,0.18,1048576,text+image+video->text
 upstage/solar-mini-4-5,Upstage: Solar Mini 4.5,upstage,0.03,0.12,524288,text->text
 google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),google,0.032,0.117,262144,text+image+video->text
-deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,0.034,0.75,1048576,text+image->text
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,0.034,0.75,1048576,text+image->text
+deepseek/deepseek-v4.1-flash-1214,DeepSeek: DeepSeek V4.1 Flash 1214,deepseek,0.034,0.6,1048576,text+image->text
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,~deepseek,0.034,0.6,1048576,text+image->text
 amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon,0.035,0.14,128000,text->text
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,0.035,0.149,1048576,text+image->text
 openai/gpt-oss-120b,OpenAI: gpt-oss-120b,openai,0.037,0.17,131072,text->text
@@ -46,9 +46,9 @@ z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai,0.042,0.184,1048576,text+image+video
 ~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,~z-ai,0.042,0.184,1048576,text+image+video->text
 tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,tencent,0.044,0.177,8192,text->text
 deepseek/deepseek-v4-flash-0731:batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),deepseek,0.048,0.144,1048576,text->text
-deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,0.048,0.19,1048576,text+image->text
 anthropic/claude-haiku-5.5:batch,Anthropic: Claude Haiku 5.5 (batch),anthropic,0.05,0.25,1000000,text+image+file->text
 deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek,0.05,0.48,1048576,text+image->text
+deepseek/deepseek-v4.1-flash-1214:batch,DeepSeek: DeepSeek V4.1 Flash 1214 (batch),deepseek,0.05,0.15,1048576,text+image->text
 deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),deepseek,0.05,0.15,1048576,text+image->text
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,0.05,0.15,131072,text+image->text
 google/gemma-3-4b-it,Google: Gemma 3 4B,google,0.05,0.1,131072,text+image->text
@@ -86,7 +86,7 @@ nvidia/nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,nvidia,0.075,0.4,2621
 openai/gpt-4o-mini:batch,OpenAI: GPT-4o-mini (batch),openai,0.075,0.3,128000,text+image+file->text
 prism-ml/ternary-bonsai-2-27b,PrismML: Ternary Bonsai 2 27B,prism-ml,0.075,0.5,262144,text+image->text
 qwen/qwen3.8-27b:tee,Qwen: Qwen3.8 27B (TEE),qwen,0.075,1.56,262144,text+image+video->text
-google/gemma-3-27b-it,Google: Gemma 3 27B,google,0.08,0.16,131072,text+image->text
+google/gemma-3-27b-it,Google: Gemma 3 27B,google,0.08,0.45,131072,text+image->text
 gryphe/mythomax-l2-13b,MythoMax 13B,gryphe,0.08,0.11,4096,text->text
 liquid/lfm-3-1.7b,LiquidAI: LFM3-1.7B,liquid,0.08,0.2,262144,text->text
 prism-ml/ternary-bonsai-2-9b,PrismML: Ternary Bonsai 2 9B,prism-ml,0.08,0.13,262144,text+image->text
@@ -99,10 +99,10 @@ deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,0.09,0.18,1
 qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,qwen,0.09,0.55,262144,text->text
 upstage/solar-pro-4-contributor,Upstage: Solar Pro 4 Contributor,upstage,0.09,0.36,524288,text->text
 google/gemma-4-31b-it:tee,Google: Gemma 4 31B (TEE),google,0.096,0.296,262144,text+image+video->text
+deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,0.098,0.294,1048576,text+image->text
 anthropic/claude-haiku-5.5,Anthropic: Claude Haiku 5.5,anthropic,0.1,0.5,1000000,text+image+file->text
 bytedance-seed/seed-2.0-mini,ByteDance Seed: Seed-2.0-Mini,bytedance-seed,0.1,0.4,262144,text+image+video->text
 bytedance/ui-tars-1.5-7b,ByteDance: UI-TARS 7B ,bytedance,0.1,0.2,128000,text+image->text
-deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,0.1,0.4,1048576,text+image->text
 google/gemini-2.5-flash-lite,Google: Gemini 2.5 Flash Lite,google,0.1,0.4,1048576,text+image+file+audio+video->text
 meta-llama/llama-4-scout,Meta: Llama 4 Scout,meta-llama,0.1,0.3,1310720,text+image->text
 meta/muse-ember,Meta: Muse Ember,meta,0.1,0.5,1048576,text+image+file+audio+video->text
@@ -121,11 +121,11 @@ rekaai/reka-edge,Reka Edge,rekaai,0.1,0.1,16384,text+image+video->text
 rekaai/reka-flash-3,Reka Flash 3,rekaai,0.1,0.2,65536,text->text
 ~anthropic/claude-haiku-latest,Anthropic: Claude Haiku Latest,~anthropic,0.1,0.5,1000000,text+image+file->text
 ~openai/gpt-luna-latest,OpenAI: GPT Luna Latest,~openai,0.1,0.5,1050000,text+image+file->text
+qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,0.117,0.878,262144,text+image+video->text
 inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,inclusionai,0.12,0.36,131072,text+image->text
 qwen/qwen3-14b,Qwen: Qwen3 14B,qwen,0.12,0.24,40960,text->text
 qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,qwen,0.12,0.5,40960,text->text
 qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,qwen,0.12,0.8,262144,text->text
-qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,0.12,0.9,262144,text+image+video->text
 google/gemini-3.1-flash-lite-image:batch,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),google,0.125,0.75,65536,text+image->text+image
 google/gemini-3.1-flash-lite:batch,Google: Gemini 3.1 Flash Lite (batch),google,0.125,0.75,1048576,text+image+file+audio+video->text
 reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,reflection,0.125,0.4,1048576,text->text
@@ -244,7 +244,6 @@ google/gemini-3.1-flash-image,Google: Nano Banana 2 (Gemini 3.1 Flash Image),goo
 google/gemini-3.1-flash-image-preview,Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview),google,0.5,3.0,65536,text+image->text+image
 inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,inclusionai,0.5,1.0,262144,text+image->text
 mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,0.5,1.5,262144,text+image+file->text
-moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,moonshotai,0.5,2.5,262144,text+image->text
 openai/gpt-6.1-terra-pro:batch,OpenAI: GPT-6.1 Terra Pro (batch),openai,0.5,2.5,1050000,text+image+file->text
 openai/gpt-6.1-terra:batch,OpenAI: GPT-6.1 Terra (batch),openai,0.5,2.5,1050000,text+image+file->text
 xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi,0.5,1.0,1048576,text+image+audio+video->text
@@ -255,6 +254,7 @@ thedrummer/skyfall-36b-v2,TheDrummer: Skyfall 36B V2,thedrummer,0.55,0.8,32768,t
 meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,meta-llama,0.59,0.79,131072,text->text
 elorian/glimpse,Elorian: Glimpse,elorian,0.6,3.0,262144,text+image+video->text
 minimax/minimax-m2.7,MiniMax: MiniMax M2.7,minimax,0.6,1.8,196608,text->text
+moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,moonshotai,0.6,3.0,262144,text+image->text
 nex-agi/nex-ic,Nex AGI: Nex-IC,nex-agi,0.6,2.4,262144,text+image->text
 openai/gpt-audio-mini,OpenAI: GPT Audio Mini,openai,0.6,2.4,128000,text+audio->text+audio
 writer/palmyra-x5,Writer: Palmyra X5,writer,0.6,6.0,1040000,text->text
